@@ -1,10 +1,10 @@
 // The Hundred-Play Pitch Jam entry — writes the pitch to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const pitch = `Name: Postpone — drag today's flood to Friday
-Hook: You are Fate's scheduling clerk: disasters arrive as cards on a week calendar, and your only power is dragging them to another day.
-Core loop: First 30 seconds: a flood card lands on Tuesday; drag it to Friday, watch it merge with the earthquake you parked there into one giant quake-flood, then spend your one "cancel" stamp before the day ticks over.
-Why replay: Nothing you postpone goes away — stacked disasters merge into bigger ones, so every run's boss is literally built from your own delays. Thirty disaster cards, one calendar, and Fate's auditor stamps one card "non-negotiable" each night; survive the week you scheduled.
+const pitch = `Name: One Pot, Nine Liars
+Hook: Nine market vendors sell you magic ingredients, and every one of them lies about what the ingredient does — you cook by tasting, not trusting.
+Core loop: First 30 seconds: buy "sweet" emberpepper from smiling Rosa, taste it (it numbs your tongue for ten seconds), adjust the stew for Judge Pell's craving, and serve before the market bell.
+Why replay: Ingredient effects reshuffle each run but vendors keep their lying habits — Rosa always swaps sweet and sour, Tomas exaggerates heat — so your recipe book of proven truths grows while their habits rotate weekly. Twenty-seven ingredients, nine named liars, one perfect bowl always one taste away.
 `;
 
 mkdirSync("/output", { recursive: true });

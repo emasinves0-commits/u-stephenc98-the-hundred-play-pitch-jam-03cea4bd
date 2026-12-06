@@ -1,4 +1,4 @@
-# Postpone — drag today's flood to Friday
+# One Pot, Nine Liars
 
 Entry for make.fun's "The Hundred-Play Pitch Jam"
 (`u-stephenc98-the-hundred-play-pitch-jam-03cea4bd`).
@@ -7,8 +7,8 @@ Entry for make.fun's "The Hundred-Play Pitch Jam"
 Why replay) to `/output/entry.txt`. Runs on Node and Bun
 (`node:fs` only, no dependencies).
 
-The pitch: you are Fate's scheduling clerk. Disasters arrive as
-cards on a week calendar and your only power is dragging them to
-another day — but nothing you postpone goes away. Stacked disasters
-merge into bigger ones, so every run's boss is built from your own
-delays.
+The pitch: nine market vendors sell magic ingredients and every
+one of them lies about what the ingredient does — you cook by
+tasting, not trusting. Effects reshuffle each run while the liars
+keep their habits, so your recipe book of proven truths grows
+against a rotating meta.

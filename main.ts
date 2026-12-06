@@ -7,5 +7,6 @@ Core loop: First 30 seconds: buy "sweet" emberpepper from smiling Rosa, taste it
 Why replay: Ingredient effects reshuffle each run but vendors keep their lying habits — Rosa always swaps sweet and sour, Tomas exaggerates heat — so your recipe book of proven truths grows while their habits rotate weekly. Twenty-seven ingredients, nine named liars, one perfect bowl always one taste away.
 `;
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", pitch, "utf8");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(`${outDir}/entry.txt`, pitch, { encoding: "utf8", mode: 0o644 });
